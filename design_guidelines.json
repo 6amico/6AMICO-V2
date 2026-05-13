@@ -1,0 +1,88 @@
+{
+  "theme_archetype": {
+    "theme": "LIGHT",
+    "archetype": "Archetype 1 (Organic & Earthy) blended with Archetype 5 (Editorial)",
+    "description": "Modern-editorial magazine meets warm-territorial history. Evokes the feeling of an antique Abruzzo manuscript blended with modern digital intelligence."
+  },
+  "color_palette": {
+    "background_primary": "#F6F4EF",
+    "background_secondary": "#EAE5D9",
+    "text_primary": "#1A1918",
+    "text_secondary": "#4A4743",
+    "primary": "#A6422D",
+    "secondary": "#C8A97E",
+    "accent": "#6D7B66",
+    "surface": "#FFFFFF",
+    "surface_glass": "rgba(246, 244, 239, 0.8)",
+    "border": "#D5CDBE"
+  },
+  "typography": {
+    "headings": {
+      "family": "'Cormorant Garamond', serif",
+      "weights": ["400", "500", "600"],
+      "usage": "H1, H2, large editorial quotes, village names"
+    },
+    "body": {
+      "family": "'DM Sans', sans-serif",
+      "weights": ["400", "500"],
+      "usage": "Main body text, descriptions, functional UI (buttons, forms)"
+    },
+    "mono": {
+      "family": "'JetBrains Mono', monospace",
+      "usage": "QR code IDs, technical details, dates/archives"
+    }
+  },
+  "spacing_and_layout": {
+    "grid_strategy": "Editorial Masonry & Bento Tetris Mode A. Asymmetrical layouts with overlapping text on images. Avoid perfectly symmetrical grids for marketing sections.",
+    "paddings": "Generous spacing. Use p-8 to p-24 for main sections. Allow negative space to breathe.",
+    "alignment": "Optical alignment. Left-align text for readability, use center alignment sparingly for poetic quotes."
+  },
+  "surface_styles": {
+    "cards": "Subtle borders (border-[#D5CDBE]), background white or transparent, light shadow. Use rounded-xl maximum. Avoid heavy 'SaaS' shadowing.",
+    "glassmorphism": "backdrop-blur-xl bg-[#F6F4EF]/80 with 1px solid border of white/40. Perfect for sticky navs and floating elements.",
+    "qr_scanner": "Technical neumorphism mixed with gold accents for the 'Smart Tourism' feel."
+  },
+  "components_instructions": {
+    "hero": "Full viewport height or 80vh. Background image of Gran Sasso or Village, masked with a gradient overlay (bg-gradient-to-r from-[#1A1918]/70 via-[#1A1918]/40 to-transparent) to ensure text contrast. Large Cormorant Garamond typography.",
+    "village_cards": "Vertical cards. Image top, text bottom. Hover effect: image scales slightly (scale-105) with overflow hidden, border changes to Terracotta.",
+    "social_squares": "Feed-style layout. Clean lines, text-sm for meta data (time, user). Use gentle dividers.",
+    "chatbot": "Floating action button in bottom right. Chat window uses Ivory background with Sage accents for user messages.",
+    "navigation": "Sticky glassmorphism header. Must include language switcher (IT/EN/FR/DE/ES). Logo in serif text or custom SVG."
+  },
+  "motion_and_interactions": {
+    "hover": "Subtle opacity shifts and gentle transforms (-translate-y-1) for interactive elements.",
+    "scroll": "Parallax effects on hero images and village cards using framer-motion. Slower staggered reveal for editorial content.",
+    "page_load": "Staggered fade-up for grid items."
+  },
+  "image_urls": [
+    {
+      "url": "https://images.pexels.com/photos/19072073/pexels-photo-19072073.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "hero",
+      "description": "Gran Sasso sunset, used for main hero background"
+    },
+    {
+      "url": "https://images.pexels.com/photos/36458699/pexels-photo-36458699.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "village_campli",
+      "description": "Certaldo/Medieval village, used for Campli or Mosciano village cards"
+    },
+    {
+      "url": "https://images.pexels.com/photos/36532290/pexels-photo-36532290.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "village_crognaleto",
+      "description": "Rustic rooftops, used for Crognaleto or other villages"
+    },
+    {
+      "url": "https://images.pexels.com/photos/18335950/pexels-photo-18335950.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "tourism_nature",
+      "description": "Rugged Apennines for nature/tourism section"
+    },
+    {
+      "url": "https://images.pexels.com/photos/36770275/pexels-photo-36770275.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "local_economy",
+      "description": "Chefs preparing food, representing local merchants / Porchetta"
+    }
+  ],
+  "testing_attributes": {
+    "rule": "All interactive elements MUST have data-testid attributes (e.g., data-testid='lang-switcher', data-testid='chat-btn')."
+  },
+  "instructions_to_main_agent": "Ensure tailwind is configured with these custom colors. Install @fontsource/cormorant-garamond and @fontsource/dm-sans. Use Lucide-react for icons. Build the multi-language switcher in the header. Construct an editorial layout using pure HTML/Tailwind for the marketing sections, and Shadcn for interactive pieces like the Chatbot, Dropdowns, and QR Modals. DO NOT use placeholder images, rely entirely on the provided image_urls. For the map, use an SVG of Italy/Abruzzo or a styled abstract representation."
+}
